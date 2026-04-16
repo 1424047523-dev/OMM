@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oriental Music Magazine</title>
+    <meta
+      name="description"
+      content="Oriental Music Magazine 是一个聚焦东方语境下音乐分享、专辑乐评与编辑策展的在线音乐杂志。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Oriental Music Magazine home">
+          <span class="brand-mark">東</span>
+          <span class="brand-copy">
+            <strong>Oriental Music Magazine</strong>
+            <small>以东方精神书写现代听觉</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link active" href="#featured">精选</a>
+          <a class="nav-link" href="#reviews">乐评</a>
+          <a class="nav-link" href="#dispatches">专栏</a>
+          <a class="nav-link" href="#lists">榜单</a>
+          <a class="nav-link" href="#community">社区</a>
+        </nav>
+        <button class="header-action" type="button">投稿 / Newsletter</button>
+      </header>
+
+      <main id="top">
+        <section class="feature-grid" id="featured">
+          <div class="section-heading feature-heading">
+            <div class="feature-heading-copy">
+              <p class="section-kicker">Featured Stream</p>
+              <p class="feature-mini-title">热点与新作</p>
+            </div>
+            <div class="feature-heading-status" aria-live="polite">
+              <p class="feature-status-label">Now Showing</p>
+              <p class="feature-status-value" id="feature-status-value">01 / 04</p>
+            </div>
+            <div class="feature-controls">
+              <button class="feature-arrow" id="feature-prev" type="button" aria-label="Scroll featured left">
+                ←
+              </button>
+              <button class="feature-arrow" id="feature-next" type="button" aria-label="Scroll featured right">
+                →
+              </button>
+            </div>
+          </div>
+          <div class="featured-stage" id="featured-stage">
+            <div class="featured-track" id="featured-track"></div>
+            <div class="featured-pagination" id="featured-pagination"></div>
+          </div>
+        </section>
+
+        <section class="reviews-section" id="reviews">
+          <div class="section-heading">
+            <p class="section-kicker">Latest Reviews</p>
+            <h2>最新乐评</h2>
+          </div>
+          <div class="filter-row">
+            <button class="filter-pill active" type="button">全部</button>
+            <button class="filter-pill" type="button">华语</button>
+            <button class="filter-pill" type="button">J-Pop / J-Rock</button>
+            <button class="filter-pill" type="button">K-Indie</button>
+            <button class="filter-pill" type="button">Electronic</button>
+          </div>
+          <div class="review-list" id="review-list"></div>
+        </section>
+
+        <section class="dispatches-section" id="dispatches">
+          <div class="section-heading">
+            <p class="section-kicker">Dispatches</p>
+            <h2>编辑部专栏</h2>
+          </div>
+          <div class="dispatch-grid">
+            <article class="dispatch-card accent-sand">
+              <p class="card-tag">Essay</p>
+              <h3>为什么“东方精神”不是视觉包装，而是编辑方法</h3>
+              <p>我们关心的不是符号上的中国风，而是中文思维如何改变评价音乐的尺度与句法。</p>
+            </article>
+            <article class="dispatch-card accent-olive">
+              <p class="card-tag">Interview</p>
+              <h3>和深圳独立厂牌主理人聊“潮湿城市里的节奏美学”</h3>
+              <p>潮湿、迭代、密度和速度，这些现实经验如何慢慢进入鼓点、低频和编曲层次。</p>
+            </article>
+            <article class="dispatch-card accent-ink">
+              <p class="card-tag">Field Notes</p>
+              <h3>从小剧场到白盒空间：声音如何获得新的观看方式</h3>
+              <p>当演出现场被当成一幅可行走的画面来设计，听觉空间就不再只是背景，而是结构本身。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="list-section" id="lists">
+          <div class="section-heading">
+            <p class="section-kicker">Curated Lists</p>
+            <h2>编辑精选榜单</h2>
+          </div>
+          <div class="list-layout">
+            <article class="list-card">
+              <p class="card-tag">Best New Music</p>
+              <ol id="best-new-music-list"></ol>
+            </article>
+            <article class="list-card">
+              <p class="card-tag">Weekend Mix</p>
+              <p>
+                一份适合黄昏、阅读与夜间散步的 90 分钟歌单，关键词不是“氛围感”，而是气息、转折、停顿与余韵。
+              </p>
+              <a class="text-link" href="/">打开歌单预览</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="community-section" id="community">
+          <div class="community-copy">
+            <p class="section-kicker">Community</p>
+            <h2>让中文世界拥有一种更有骨气的现代音乐写作</h2>
+            <p>
+              Oriental Music Magazine
+              想建立的不是又一个资讯入口，而是一种有立场的编辑现场。它尊重现代音乐的复杂性，也相信中国式的审美经验能够提供新的理解框架。
+            </p>
+          </div>
+          <form class="community-form">
+            <label>
+              邮箱
+              <input type="email" placeholder="editorial@omm.com" />
+            </label>
+            <label>
+              你更想读
+              <select>
+                <option>深度乐评</option>
+                <option>中文乐评方法论</option>
+                <option>城市现场观察</option>
+                <option>策展式歌单</option>
+              </select>
+            </label>
+            <button type="button" class="primary-button">订阅编辑来信</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="./content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
